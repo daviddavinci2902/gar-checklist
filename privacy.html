@@ -5,45 +5,76 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kebijakan Privasi — Daily Checklist GAR</title>
 <style>
-  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:#0b1220; color:#e8eef7; }
-  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; line-height: 1.65; color:#cfdae8; }
-  h1 { color:#fff; }
-  a { color:#2dd4ff; }
+  :root{
+    --bg:#081120; --bg2:#0d1a30; --glass:rgba(17,29,50,.78);
+    --line:rgba(56,189,248,.28); --cyan:#38e1ff; --green:#3ddc97;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;color:#eaf2fd;line-height:1.65;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+    background:
+      radial-gradient(900px 480px at 85% -5%, rgba(56,225,255,.16), transparent 60%),
+      radial-gradient(800px 500px at -10% 25%, rgba(61,220,151,.10), transparent 55%),
+      linear-gradient(180deg,var(--bg),var(--bg2) 55%,var(--bg));
+    min-height:100vh;
+  }
+  a{color:var(--cyan)}
+  .wrap{max-width:760px;margin:0 auto;padding:44px 20px 64px}
+  .back{font-weight:700;text-decoration:none}
+  .glass{
+    background:var(--glass);border:1px solid var(--line);border-radius:20px;margin-top:20px;
+    box-shadow:0 18px 44px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.05);
+    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:28px;
+  }
+  h1{margin:0 0 18px;font-size:30px}
+  h2{font-size:19px;margin:26px 0 8px;color:#fff}
+  h2:first-child{margin-top:0}
+  p,li{color:#b9cbdf}
+  ul{padding-left:20px}
+  .none-contact{
+    border:1px dashed rgba(255,176,32,.55);background:rgba(255,176,32,.07);
+    border-radius:12px;padding:12px 16px;color:#f5dcb0;
+  }
+  footer{padding:10px 0 36px;text-align:center;color:#7d8ea3;font-size:13.5px}
 </style>
 </head>
 <body>
-<main>
-  <h1>Kebijakan Privasi — Daily Checklist GAR (PT SNT)</h1>
-  <p>Aplikasi ini adalah aplikasi internal perusahaan untuk pencatatan
-     pemeriksaan harian (checklist) instalasi dan infrastruktur pada jaringan
-     kantor.</p>
+<main class="wrap">
+  <a class="back" href="index.html">← Kembali ke halaman unduhan</a>
+  <div class="glass">
+    <h1>Kebijakan Privasi — Daily Checklist GAR (PT SNT)</h1>
 
-  <h2>Data yang diproses</h2>
-  <ul>
-    <li>Username akun pengguna untuk login.</li>
-    <li>Nilai hasil pemeriksaan checklist yang diisi petugas dan dikirim ke
-        server perusahaan pada jaringan internal kantor.</li>
-    <li>Alamat IP perangkat pada jaringan kantor yang diperlukan untuk
-        berkomunikasi dengan server internal.</li>
-  </ul>
+    <h2>Data yang diproses</h2>
+    <p>Aplikasi ini adalah aplikasi internal perusahaan untuk pencatatan
+       pemeriksaan harian (checklist) instalasi dan infrastruktur pada jaringan
+       kantor. Data yang diproses:</p>
+    <ul>
+      <li>Username akun pengguna untuk login.</li>
+      <li>Nilai hasil pemeriksaan checklist yang diisi petugas dan dikirim ke
+          server perusahaan pada jaringan internal kantor.</li>
+      <li>Alamat IP perangkat pada jaringan kantor yang diperlukan untuk
+          berkomunikasi dengan server internal.</li>
+    </ul>
 
-  <h2>Tidak ada iklan dan pelacak</h2>
-  <p>Data pengguna tidak dijual dan tidak dibagikan kepada pihak ketiga.
-     Iklan tidak ditampilkan dan tidak ada pelacak pihak ketiga yang tertanam.</p>
+    <h2>Tidak ada iklan dan pelacak</h2>
+    <p>Data pengguna tidak dijual dan tidak dibagikan kepada pihak ketiga.
+       Iklan tidak ditampilkan dan tidak ada pelacak pihak ketiga yang tertanam.</p>
 
-  <h2>Jaringan</h2>
-  <p>Aplikasi hanya berfungsi pada jaringan kantor (Wi-Fi internal).
-     Komunikasi dengan server internal menggunakan jaringan lokal perusahaan.</p>
+    <h2>Jaringan</h2>
+    <p>Aplikasi hanya berfungsi pada jaringan kantor (Wi-Fi internal).
+       Komunikasi dengan server internal menggunakan jaringan lokal perusahaan.</p>
 
-  <h2>Penghapusan data</h2>
-  <p>Permintaan akses atau penghapusan data pengguna dapat diajukan melalui
-     email dukungan perusahaan yang tercantum pada halaman unduhan.
-     Data akun dan catatan terkait akan dihapus sesuai permintaan yang sah.</p>
+    <h2>Penghapusan data</h2>
+    <p>Permintaan akses atau penghapusan data pengguna dapat diajukan melalui
+       administrator/departemen IT perusahaan. Data akun dan catatan terkait
+       akan dihapus sesuai permintaan yang sah.</p>
 
-  <h2>Kontak</h2>
-  <p>[zacharias.david@snt_08]</p>
-
-  <p><a href="index.html">Kembali ke halaman unduhan</a></p>
+    <h2>Kontak</h2>
+    <!-- GANTI baris kontak di bawah ini dengan email dukungan perusahaan yang aktif. -->
+    <p class="none-contact">Hubungi administrator/departemen IT SNT PSN GROUP untuk permintaan data dan privasi.</p>
+  </div>
 </main>
+<footer>Hak cipta © 2026 Muh. Alka &amp; Zacharias — SNT PSN GROUP</footer>
 </body>
 </html>
